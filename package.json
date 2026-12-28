@@ -1,0 +1,11 @@
+{
+  "name": "swan",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --target=es2022 --outfile=assets/app.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "three": "^0.188.0"
+  }
+}
